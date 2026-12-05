@@ -1,0 +1,46 @@
+# LazyVim
+
+Press `Esc` for Normal mode. Tap `Space` and pause to see the which-key menu. For example, tap `Space`, then `b`, and pause again to see buffer commands. Spaces between key names below mean successive presses. A plus sign means hold the keys together. Uppercase letters use Shift.
+
+## Open a file or switch buffers
+
+A **buffer** holds a file you've opened. A **window** is a split that displays a buffer. To swap the file in the current split, use a buffer shortcut. To move the cursor to a split you can already see, use a window shortcut.
+
+| I want to… | Keys |
+| --- | --- |
+| Toggle the file explorer at the project root | `Space e` |
+| Open the explorer at Neovim's working directory (shown by `:pwd`) | `Space E` |
+| Find a file by part of its name in the project | `Space f f`, type part of the name, then `Enter` |
+| Search for text across project files | `Space /`, type the text, then `Enter` on a match |
+| Pick from open buffers | `Space ,`, type part of a name, then `Enter` |
+| Cycle to the previous or next buffer | `Shift+h` / `Shift+l` |
+| Flip between the two buffers I last used in this window | `Space b b` |
+| Close the current buffer and keep the split | `Space b d` |
+| Reopen a recently used file | `Space f r` |
+
+In the **Snacks explorer**, use `j` / `k` to select a row, `l` to expand a folder or open a file, and `h` to collapse a folder. Press `H` to show hidden files, `a` to add a file or directory, or `r` to rename the selected entry.
+
+## Work in two windows
+
+| I want to… | Keys |
+| --- | --- |
+| Split side by side | Press `Space`, then the pipe character (vertical bar) |
+| Split into top and bottom windows | `Space -` |
+| Focus the window to the left / below / above / right | `Ctrl+h` / `Ctrl+j` / `Ctrl+k` / `Ctrl+l` |
+| Make the split wider / narrower | `Ctrl+Right` / `Ctrl+Left` |
+| Zoom the current window and restore the layout | `Space w m` |
+| Close this split | `Space w d` |
+
+**Inside Zellij**, press `Ctrl+g` to lock Zellij before using `Ctrl+h` in LazyVim. In Zellij's normal mode, that key enters its pane-move mode. Press `Ctrl+g` again to restore Zellij shortcuts.
+
+**Try it with these sheets.** Open `nvim lazyvim.md` from this repository. Press `Space` then the pipe character, use `Space f f` to open `zellij.md` in the new split, and press `Ctrl+h` to return to this file.
+
+## Local C++ shortcuts
+
+| Key | What the local mapping does |
+| --- | --- |
+| `F4` | Opens a vertical terminal and runs the existing executable named after the current file. For `main.cpp`, it runs `./main` from the working directory. |
+| `F5` | Saves all files, compiles the working directory's `*.cpp` with C++20 into an executable named after the current file, then runs it if compilation succeeds. |
+| `F6` | Saves the file, configures CMake in `build/`, builds it, then runs `./build/app` if the build succeeds. |
+
+To look up a shortcut by description, press `Space s k` and type a word such as `window`. To see what defines one exact mapping, enter `:verbose nmap <C-h>`. [LazyVim keymap reference](https://www.lazyvim.org/keymaps)

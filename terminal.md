@@ -1,0 +1,50 @@
+# Terminal shortcuts for Zsh
+
+These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindings. A plus sign means hold the keys together. Inside Zellij, press `Ctrl+g` to pass a conflicting shortcut to the shell, then press it again to unlock.
+
+## Edit the command before pressing Enter
+
+| I want to… | Keys |
+| --- | --- |
+| Delete the word before the cursor | `Ctrl+w` |
+| Paste back the last text cut with `Ctrl+w`, `Ctrl+k`, or `Ctrl+u` | `Ctrl+y` |
+| Jump to the beginning / end of the line | `Ctrl+a` / `Ctrl+e` |
+| Move one word left / right | `Ctrl+Left` / `Ctrl+Right` |
+| Cut from the cursor to the end | `Ctrl+k` |
+| Cut the whole line in Zsh | `Ctrl+u` |
+| Undo the last edit | `Ctrl+x`, then `Ctrl+u` |
+| Insert the previous command's last argument | `Alt+.` (or `Esc`, then `.`) |
+| Search command history | `Ctrl+r`, then type a distinctive fragment |
+| Complete a filename or command | `Tab` |
+| Accept the gray Zsh autosuggestion | `Right` with the cursor at the end of the line |
+| Redraw the screen, keeping the current input | `Ctrl+l` |
+| Edit a long command in the configured editor | `Ctrl+x`, then `Ctrl+e`. Save and exit to return it to the prompt. |
+
+**Try it.** Type `echo alpha beta` without pressing Enter. Press `Ctrl+w` to remove `beta`, then `Ctrl+y` to restore it. Press `Ctrl+c` to discard the practice line.
+
+## Move around and reuse paths
+
+| I want to… | Type |
+| --- | --- |
+| Return to the previous directory | `cd -`. Repeat to alternate between the two directories. |
+| Visit my home directory / go up two levels | `cd` / `cd ../..` |
+| See recently visited directories with numbers | `dirs -v`. Oh My Zsh automatically adds directories as you visit them. |
+| Revisit the directory numbered 2 | `cd ~2`. Substitute a number from `dirs -v`. |
+| Run one command elsewhere and keep my current directory | `(cd ~/Documents && ls)` |
+| Create nested directories in one go | `mkdir -p notes/terminal` |
+| Find text recursively with line numbers, ignoring case | `rg -in 'buffer' ~/Documents/shortcuts` |
+
+**Reuse a long argument.** After `ls -ld ~/Documents/shortcuts`, type `cd ` including the space and press `Alt+.`. Zsh inserts the path so you can check it before pressing Enter.
+
+## Control a running job
+
+| I want to… | Keys or command |
+| --- | --- |
+| Interrupt the foreground command | `Ctrl+c` |
+| Suspend it and return to the prompt | `Ctrl+z` |
+| List this shell's jobs | `jobs` |
+| Bring the most recent job back to the foreground | `fg` |
+| Resume a suspended job in the background | `bg` |
+| Start a command in the background | `sleep 60 &` |
+
+For example, press `Ctrl+z` in a foreground Neovim session, run a shell command, then type `fg` to resume editing. To inspect a binding in your current shell, run `bindkey '^W'`. [Zsh line editor](https://zsh.sourceforge.io/Doc/Release/Zsh-Line-Editor.html) · [Zsh builtins](https://zsh.sourceforge.io/Doc/Release/Shell-Builtin-Commands.html)

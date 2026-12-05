@@ -1,0 +1,11 @@
+# Shortcuts
+
+A personal reference for the commands I reach for while editing files and working in a terminal.
+
+| When I want to… | Open |
+| --- | --- |
+| Switch buffers, move between splits, or open the file explorer | [LazyVim](lazyvim.md) |
+| Start a project session, detach, or open a pane from the CLI | [Zellij](zellij.md) |
+| Edit a command, reuse an argument, or jump back to a directory | [Terminal and Zsh](terminal.md) |
+
+Search all three sheets from this folder with `rg -in 'buffer|detach|previous directory' *.md`. To add a program, create a Markdown file named after it and add a row above.
