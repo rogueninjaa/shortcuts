@@ -1,6 +1,6 @@
 # Terminal shortcuts for Zsh
 
-These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindings. A plus sign means hold the keys together. Inside Zellij, press `Ctrl+g` to pass a conflicting shortcut to the shell, then press it again to unlock.
+These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindings. A plus sign means hold the keys together. Inside Zellij, press `Ctrl+Alt+g` to pass a conflicting shortcut to the shell, then press it again to unlock.
 
 ## Open and switch terminal windows
 

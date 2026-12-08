@@ -46,7 +46,7 @@ A **pane** runs a terminal or program. A **tab** groups panes. These commands ac
 
 | From Zellij normal mode | Effect |
 | --- | --- |
-| `Ctrl+g` | Lock or unlock Zellij shortcuts so the foreground program can receive keys like `Ctrl+h` and `Ctrl+s`. |
+| `Ctrl+Alt+g` | Lock or unlock Zellij shortcuts so the foreground program can receive keys like `Ctrl+h` and `Ctrl+s`. |
 | `Ctrl+p`, then `r` or `d` | Open a pane to the right or below. |
 | `Alt+h` / `Alt+j` / `Alt+k` / `Alt+l` | Focus left / down / up / right. At a horizontal edge, left or right can switch tabs. |
 | `Ctrl+t`, then `n` | Open a tab. |

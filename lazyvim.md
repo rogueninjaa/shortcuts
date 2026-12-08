@@ -31,7 +31,7 @@ In the **Snacks explorer**, use `j` / `k` to select a row, `l` to expand a folde
 | Zoom the current window and restore the layout | `Space w m` |
 | Close this split | `Space w d` |
 
-**Inside Zellij**, press `Ctrl+g` to lock Zellij before using `Ctrl+h` in LazyVim. In Zellij's normal mode, that key enters its pane-move mode. Press `Ctrl+g` again to restore Zellij shortcuts.
+**Inside Zellij**, press `Ctrl+Alt+g` to lock Zellij before using `Ctrl+h` in LazyVim. In Zellij's normal mode, that key enters its pane-move mode. Press `Ctrl+Alt+g` again to restore Zellij shortcuts.
 
 **Try it with these sheets.** Open `nvim lazyvim.md` from this repository. Press `Space` then the pipe character, use `Space f f` to open `zellij.md` in the new split, and press `Ctrl+h` to return to this file.
 
@@ -44,3 +44,7 @@ In the **Snacks explorer**, use `j` / `k` to select a row, `l` to expand a folde
 | `F6` | Saves the file, configures CMake in `build/`, builds it, then runs `./build/app` if the build succeeds. |
 
 To look up a shortcut by description, press `Space s k` and type a word such as `window`. To see what defines one exact mapping, enter `:verbose nmap <C-h>`. [LazyVim keymap reference](https://www.lazyvim.org/keymaps)
+
+## Show file information
+
+In Normal mode, press `Ctrl+g` to show the current filename and cursor position. Zellij uses `Ctrl+Alt+g` to lock or unlock its shortcuts.
