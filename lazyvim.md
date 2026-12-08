@@ -45,6 +45,20 @@ In the **Snacks explorer**, use `j` / `k` to select a row, `l` to expand a folde
 
 To look up a shortcut by description, press `Space s k` and type a word such as `window`. To see what defines one exact mapping, enter `:verbose nmap <C-h>`. [LazyVim keymap reference](https://www.lazyvim.org/keymaps)
 
+## Neovim registers and the system clipboard
+
+Ordinary `y`, `d`, `c` and `p` use Neovim's registers. Deleting text preserves the system clipboard, including text copied from another application.
+
+| I want to… | Keys |
+| --- | --- |
+| Paste something copied outside Neovim after the cursor | `"+p` |
+| Paste it before the cursor | `"+P` |
+| Copy selected text to the system clipboard | Select in Visual mode, then `"+y` |
+| Copy the current line to the system clipboard | `"+yy` |
+| Paste the last Neovim yank or deletion | `p` |
+
+Type the double quote, plus sign, then the command in sequence. For example, delete a line with `dd`, then paste the external clipboard with `"+p`. The `+` register explicitly accesses the system clipboard.
+
 ## Clear search highlighting
 
 Press `Ctrl+c` in Normal mode to clear search highlighting. In Insert mode, press it once to return to Normal mode and again to clear highlighting. `n` and `N` still navigate the search matches. LazyVim also clears highlighting with `Esc`.
