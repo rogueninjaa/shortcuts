@@ -45,6 +45,12 @@ In the **Snacks explorer**, use `j` / `k` to select a row, `l` to expand a folde
 
 To look up a shortcut by description, press `Space s k` and type a word such as `window`. To see what defines one exact mapping, enter `:verbose nmap <C-h>`. [LazyVim keymap reference](https://www.lazyvim.org/keymaps)
 
+## Clear search highlighting
+
+Press `Ctrl+c` in Normal mode to clear search highlighting. In Insert mode, press it once to return to Normal mode and again to clear highlighting. `n` and `N` still navigate the search matches. LazyVim also clears highlighting with `Esc`.
+
+Custom shortcuts live in `~/.config/nvim/lua/config/keymaps.lua`. Inspect this one with `:verbose nmap <C-c>`. After editing and saving the file, reload it with `:luafile ~/.config/nvim/lua/config/keymaps.lua`. See the local workstation guide at `~/Documents/workstation-setup/NEOVIM-KEYMAPS.md` for modes, key notation and overrides.
+
 ## Show file information
 
 In Normal mode, press `Ctrl+g` to show the current filename and cursor position. Zellij uses `Ctrl+Alt+g` to lock or unlock its shortcuts.
