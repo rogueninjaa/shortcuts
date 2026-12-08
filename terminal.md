@@ -2,6 +2,22 @@
 
 These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindings. A plus sign means hold the keys together. Inside Zellij, press `Ctrl+g` to pass a conflicting shortcut to the shell, then press it again to unlock.
 
+## Open and switch terminal windows
+
+| Where | I want to… | Keys |
+| --- | --- | --- |
+| Ubuntu Terminal (Ptyxis) | Open a separate terminal window | `Ctrl+Shift+n` |
+| GNOME desktop | Cycle through windows of the current terminal app | Hold `Alt` and tap the key directly above `Tab` |
+| Ptyxis | Open a tab in this window | `Ctrl+Shift+t` |
+| Ptyxis | Switch to the previous / next tab | `Ctrl+PageUp` / `Ctrl+PageDown` |
+| kitty | Open a terminal inside the current tab | `Ctrl+Shift+Enter` |
+| kitty | Focus the previous / next terminal in this tab | `Ctrl+Shift+[` / `Ctrl+Shift+]` |
+| Zellij (normal mode) | Open another pane | `Alt+n` |
+| Zellij (normal mode) | Split to the right / below | `Ctrl+p`, then `r` / `d` |
+| Zellij (normal mode) | Focus the pane in a direction | `Alt+Arrow` or `Alt+h/j/k/l` (left/down/up/right) |
+
+In Zellij, moving left or right past the outermost pane can switch tabs. See the [Zellij sheet](zellij.md) for session and tab commands.
+
 ## Edit the command before pressing Enter
 
 | I want to… | Keys |
