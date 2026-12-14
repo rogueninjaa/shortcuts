@@ -48,6 +48,7 @@ In Zellij, moving left or right past the outermost pane can switch tabs. See the
 | Revisit the directory numbered 2 | `cd ~2`. Substitute a number from `dirs -v`. |
 | Run one command elsewhere and keep my current directory | `(cd ~/Documents && ls)` |
 | Create nested directories in one go | `mkdir -p notes/terminal` |
+| Create a folder and enter it | `mkcd "notes/Week 1"` creates missing parents and enters the folder even if it already exists. Requires Oh My Zsh. |
 | Find text recursively with line numbers, ignoring case | `rg -in 'buffer' ~/Documents/shortcuts` |
 
 **Reuse a long argument.** After `ls -ld ~/Documents/shortcuts`, type `cd ` including the space and press `Alt+.`. Zsh inserts the path so you can check it before pressing Enter.
