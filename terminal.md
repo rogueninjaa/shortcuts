@@ -2,6 +2,34 @@
 
 These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindings. A plus sign means hold the keys together. Inside Zellij, press `Ctrl+Alt+g` to pass a conflicting shortcut to the shell, then press it again to unlock.
 
+## My Zsh commands
+
+| Command | What it does |
+| --- | --- |
+| `sysinfo` | Hardware, temps, uptime, RAM and disk |
+| `powerstatus` | Battery, charge limit, power and GPU |
+| `netinfo` | IPs, gateways, DNS, Wi-Fi, Tailscale |
+| `ports` or `ports 3306` | Local listeners and visible processes |
+| `diskusage ~/Downloads` | Ten largest folders and total size |
+| `serverstatus` | Check server services over LAN |
+| `serverstatus --remote` | Same check over Tailscale |
+| `nas` or `nasremote` | Open storage over LAN or Tailscale |
+| `extract "course files.zip"` | Unpack in the current folder |
+| `mkcd notes/week1` | Create a folder and enter it |
+| `cheat` or `cheat mysql` | Pick a sheet or open one directly |
+| `gitstatus` | Check local documentation repos |
+| `gitstatus --fetch` | Refresh tracking data first |
+
+Run `diskusage` without a path for the current directory. Hidden folders count.
+For archive formats such as ZIP, tar.gz, tar.xz and 7z, `extract` keeps the original by default.
+
+Use `gitstatus .` for the current repository root. **Clean** describes your files.
+**Ahead 2** means two local commits are missing from the last known upstream.
+Fetching may ask for a passphrase. It leaves your working files alone.
+
+`serverstatus` may ask for your SSH password. It reports service states, resource usage,
+reboot requests and the update count from cached package lists. It runs no upgrades.
+
 ## Open and switch terminal windows
 
 | Where | I want to… | Keys |
