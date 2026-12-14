@@ -11,8 +11,9 @@ These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindin
 | `netinfo` | IPs, gateways, DNS, Wi-Fi, Tailscale |
 | `ports` or `ports 3306` | Local listeners and visible processes |
 | `diskusage ~/Downloads` | Ten largest folders and total size |
-| `serverstatus` | Check server services over LAN |
+| `serverstatus` | Services and CPU package watts |
 | `serverstatus --remote` | Same check over Tailscale |
+| `serverstatus --no-power` | Skip the wattage and sudo prompt |
 | `nas` or `nasremote` | Open storage over LAN or Tailscale |
 | `extract "course files.zip"` | Unpack in the current folder |
 | `mkcd notes/week1` | Create a folder and enter it |
@@ -29,6 +30,8 @@ Fetching may ask for a passphrase. It leaves your working files alone.
 
 `serverstatus` may ask for your SSH password. It reports service states, resource usage,
 reboot requests and the update count from cached package lists. It runs no upgrades.
+The server may also ask for sudo to read CPU package watts. This is a short average
+for the processor package only. Combine `--remote --no-power` for a quick remote check.
 
 ## Open and switch terminal windows
 
