@@ -39,9 +39,12 @@ for the processor package only. Combine `--remote --no-power` for a quick remote
 | --- | --- | --- |
 | Ubuntu Terminal (Ptyxis) | Open a separate terminal window | `Ctrl+Shift+n` |
 | GNOME desktop | Cycle through windows of the current terminal app | Hold `Alt` and tap the key directly above `Tab` |
-| Ptyxis | Open a tab in this window | `Ctrl+Shift+t` |
+| Kitty / Ptyxis | Open a tab in this window | `Ctrl+Shift+t` |
 | Ptyxis | Switch to the previous / next tab | `Ctrl+PageUp` / `Ctrl+PageDown` |
-| kitty | Open a terminal inside the current tab | `Ctrl+Shift+Enter` |
+| Kitty | Select tabs 1–10 on French AZERTY | `Alt+Shift+1` through `Alt+Shift+9`, then `Alt+Shift+0` |
+| Kitty | Select tabs 1–10 on US keyboards | `Alt+1` through `Alt+9`, then `Alt+0` |
+| Kitty | Switch to the previous / next tab | `Ctrl+Shift+Left` / `Ctrl+Shift+Right` |
+| Kitty | Open a terminal inside the current tab | `Ctrl+Shift+Enter` |
 | kitty | Focus the previous / next terminal in this tab | `Ctrl+Shift+[` / `Ctrl+Shift+]` |
 | Zellij (normal mode) | Open another pane | `Alt+n` |
 | Zellij (normal mode) | Split to the right / below | `Ctrl+p`, then `r` / `d` |
