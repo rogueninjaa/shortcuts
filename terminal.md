@@ -7,6 +7,7 @@ These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindin
 | Command | What it does |
 | --- | --- |
 | `sysinfo` | Hardware, temps, uptime, RAM and disk |
+| `aadenied` or `aadenied 30` | AppArmor denials during the last 5 or 30 minutes of this boot |
 | `powerstatus` | Battery, charge limit, power and GPU |
 | `netinfo` | IPs, gateways, DNS, Wi-Fi, Tailscale |
 | `ports` or `ports 3306` | Local listeners and visible processes |
