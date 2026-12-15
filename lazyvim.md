@@ -1,5 +1,7 @@
 # LazyVim
 
+See [Beyond the Vim Tutor](vim.md) for editing exercises, worked answers and a practice plan.
+
 Press `Esc` for Normal mode. Tap `Space` and pause to see the which-key menu. For example, tap `Space`, then `b`, and pause again to see buffer commands. Spaces between key names below mean successive presses. A plus sign means hold the keys together. Uppercase letters use Shift.
 
 ## Open a file or switch buffers
@@ -61,7 +63,7 @@ Type the double quote, plus sign, then the command in sequence. For example, del
 
 ## Clear search highlighting
 
-Press `Ctrl+c` in Normal mode to clear search highlighting. In Insert mode, press it once to return to Normal mode and again to clear highlighting. `n` and `N` still navigate the search matches. LazyVim also clears highlighting with `Esc`.
+Press `Ctrl+c` in Normal mode to clear search highlighting and Flash matches from `f`, `F`, `t` and `T`. This is a local mapping. Flash keeps syntax colors during character jumps. In Insert mode, press it once to return to Normal mode and again to clear highlighting. `n` and `N` still navigate the search matches. LazyVim also clears highlighting with `Esc`.
 
 Custom shortcuts live in `~/.config/nvim/lua/config/keymaps.lua`. Inspect this one with `:verbose nmap <C-c>`. After editing and saving the file, reload it with `:luafile ~/.config/nvim/lua/config/keymaps.lua`. See the local workstation guide at `~/Documents/workstation-setup/NEOVIM-KEYMAPS.md` for modes, key notation and overrides.
 

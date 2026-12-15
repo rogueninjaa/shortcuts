@@ -5,6 +5,7 @@ A personal reference for the commands I reach for while editing files and workin
 | When I want to… | Open |
 | --- | --- |
 | Switch buffers, move between splits, or open the file explorer | [LazyVim](lazyvim.md) |
+| Practice Vim after the Tutor, with C++ examples and answers | [Beyond the Vim Tutor](vim.md) |
 | Start a project session, detach, or open a pane from the CLI | [Zellij](zellij.md) |
 | Run coursework SQL, switch connections or inspect a database | [MySQL and Dadbod](mysql.md) |
 | Edit a command, reuse an argument, or jump back to a directory | [Terminal and Zsh](terminal.md) |
