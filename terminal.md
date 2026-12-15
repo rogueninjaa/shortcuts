@@ -46,7 +46,8 @@ for the processor package only. Combine `--remote --no-power` for a quick remote
 | Kitty | Select tabs 1–10 on US keyboards | `Alt+1` through `Alt+9`, then `Alt+0` |
 | Kitty | Switch to the previous / next tab | `Ctrl+Shift+Left` / `Ctrl+Shift+Right` |
 | Kitty | Open a terminal inside the current tab | `Ctrl+Shift+Enter` |
-| kitty | Focus the previous / next terminal in this tab | `Ctrl+Shift+[` / `Ctrl+Shift+]` |
+| Kitty | Focus the pane above / below | `Alt+Shift+k` / `Alt+Shift+j` |
+| Kitty | Focus the previous / next terminal in this tab | `Ctrl+Shift+[` / `Ctrl+Shift+]` |
 | Zellij (normal mode) | Open another pane | `Alt+n` |
 | Zellij (normal mode) | Split to the right / below | `Ctrl+p`, then `r` / `d` |
 | Zellij (normal mode) | Focus the pane in a direction | `Alt+Arrow` or `Alt+h/j/k/l` (left/down/up/right) |
