@@ -9,6 +9,12 @@ These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindin
 | `sysinfo` | Hardware, temps, uptime, RAM and disk |
 | `aadenied` or `aadenied 30` | AppArmor denials during the last 5 or 30 minutes of this boot |
 | `powerstatus` | Battery, charge limit, power and GPU |
+| `chargelimit` | Show the current battery charge limit |
+| `charge80` or `chargelimit 80` | Stop charging at 80% |
+| `charge100` or `chargelimit 100` | Allow charging to 100% |
+| `perfmode` | Select the laptop’s performance profile |
+| `balancedmode` | Select the balanced profile |
+| `quietmode` | Select the quiet profile |
 | `netinfo` | IPs, gateways, DNS, Wi-Fi, Tailscale |
 | `ports` or `ports 3306` | Local listeners and visible processes |
 | `diskusage ~/Downloads` | Ten largest folders and total size |
@@ -21,6 +27,8 @@ These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindin
 | `cheat` or `cheat mysql` | Pick a sheet or open one directly |
 | `gitstatus` | Check local documentation repos |
 | `gitstatus --fetch` | Refresh tracking data first |
+
+The power profiles use ACPI and work independently of [NVIDIA GPU modes](nvidia.md).
 
 Run `diskusage` without a path for the current directory. Hidden folders count.
 For archive formats such as ZIP, tar.gz, tar.xz and 7z, `extract` keeps the original by default.

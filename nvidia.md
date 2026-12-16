@@ -14,6 +14,6 @@ prime-select query
 
 After changing profiles, save your work and reboot for the change to take effect. Then run `prime-select query` again. `nvidia-smi` can show NVIDIA driver and GPU status when the NVIDIA driver is loaded; an error saying it cannot communicate with the driver is expected in Intel mode.
 
-## Current setup note
+## My Zsh commands
 
-The documented Zsh helper names `gpumode`, `gpustatus`, `intelmode`, `ondemandmode` and `nvidiamode` are not currently available: `~/.zshrc` has a guarded source line for `~/.config/zsh/gpu.zsh`, but that file is missing. Use the `prime-select` commands above for now. `prime-select query` currently reports `intel` on this laptop.
+`~/.zshrc` loads `~/.config/zsh/gpu.zsh`. Run `gpumode` to check the selected profile and driver status, or `gpustatus` for more detail. Use `intelmode`, `ondemandmode` or `nvidiamode` to select a profile, then save your work and reboot.
