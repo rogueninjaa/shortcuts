@@ -25,8 +25,17 @@ These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindin
 | `extract "course files.zip"` | Unpack in the current folder |
 | `mkcd notes/week1` | Create a folder and enter it |
 | `cheat` or `cheat mysql` | Pick a sheet or open one directly |
+| `codexgit` | Start Codex with workspace writes and on-request approvals |
+| `lcodex` | Start Codex with the local Ollama profile |
+| `lcodex resume` | Choose a saved Ollama chat in this directory |
+| `lcodex resume --last` | Resume the latest chat in this directory |
+| `lcodex resume SESSION_ID` | Reopen a specific local chat by its ID |
+| `lcodex -m qwen3.5:9b` | Select the original Qwen model |
+| `lcodex --disable apps --disable plugins -m qwen35-codex:9b-16k` | Start Qwen with the tested 16K shell setup |
 | `gitstatus` | Check local documentation repos |
 | `gitstatus --fetch` | Refresh tracking data first |
+
+`lcodex` expands to `codex --profile ollama-launch`. Use it for chats saved under that provider if plain `codex resume` reports `modelProviderNotConfigured`. To keep the smaller tool list when resuming, use `lcodex --disable apps --disable plugins -m qwen35-codex:9b-16k resume`. Check `ollama list` for the tag and `ollama ps` for the active context.
 
 The power profiles use ACPI and work independently of [NVIDIA GPU modes](nvidia.md).
 

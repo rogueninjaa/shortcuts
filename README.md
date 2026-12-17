@@ -9,6 +9,6 @@ A personal reference for the commands I reach for while editing files and workin
 | Start a project session, detach, or open a pane from the CLI | [Zellij](zellij.md) |
 | Run coursework SQL, switch connections or inspect a database | [MySQL and Dadbod](mysql.md) |
 | Check or switch NVIDIA hybrid graphics modes | [NVIDIA GPU modes](nvidia.md) |
-| Edit a command, reuse an argument, or jump back to a directory | [Terminal and Zsh](terminal.md) |
+| Launch local Codex, resume Ollama chats, or use Zsh shortcuts | [Terminal and Zsh](terminal.md) |
 
 Search all sheets from this folder with `rg -in 'buffer|detach|previous directory' *.md`. To add a program, create a Markdown file named after it and add a row above.
