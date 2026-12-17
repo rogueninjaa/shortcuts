@@ -62,6 +62,21 @@ for the processor package only. Combine `--remote --no-power` for a quick remote
 
 In Zellij, moving left or right past the outermost pane can switch tabs. See the [Zellij sheet](zellij.md) for session and tab commands.
 
+## Read terminal output with Vim keys
+
+In Kitty, press **Ctrl+Shift+H** to open a snapshot of the scrollback in Neovim. It starts at the bottom with standard Vim keys. For a quick scroll without opening Neovim, use `Ctrl+Shift+k` / `Ctrl+Shift+j` (up / down). Inside Zellij use [pane scrollback](zellij.md#read-pane-output).
+
+| I want to… | Keys |
+| --- | --- |
+| Move up / down | `k` / `j` |
+| Scroll half a page up / down | `Ctrl+u` / `Ctrl+d` |
+| Scroll a full page up / down | `Ctrl+b` / `Ctrl+f` |
+| Jump to the first / last line | `gg` / `G` |
+| Search backwards from the bottom | `?error`, then `Enter`. Use `n` to keep going or `N` to reverse. |
+| Search forward | `/error`, then `Enter` |
+| Copy to the system clipboard | Select with `v` or `V`, move, then press `"+y` |
+| Return to the live terminal | `Esc`, then `q` |
+
 ## Edit the command before pressing Enter
 
 | I want to… | Keys |

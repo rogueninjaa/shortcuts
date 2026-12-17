@@ -42,6 +42,20 @@ A **pane** runs a terminal or program. A **tab** groups panes. These commands ac
 | Jump to that tab by name | `zellij action go-to-tab-name logs` |
 | Detach from the session | `zellij action detach` |
 
+## Read pane output
+
+Press **Ctrl+s** in Zellij Normal mode to scroll the focused pane. If locked, unlock with `Ctrl+Alt+g` first.
+
+| In scroll mode | Effect |
+| --- | --- |
+| `k` / `j` | Up / down one line |
+| `u` / `d` | Up / down half a page |
+| `h` / `l` or `Ctrl+b` / `Ctrl+f` | Up / down a full page |
+| `e` | Open the pane history in Neovim. Search with `/word`, then quit with `:q`. |
+| `Ctrl+c` | Return to the bottom and resume typing |
+
+Outside Zellij, use [Kitty’s Neovim pager](terminal.md#read-terminal-output-with-vim-keys).
+
 ## Keys worth remembering
 
 | From Zellij normal mode | Effect |
