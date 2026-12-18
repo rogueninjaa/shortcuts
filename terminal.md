@@ -28,11 +28,11 @@ These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindin
 | `cheat codex` | Open the [Codex and Ollama reference](codex.md) |
 | `codex` or `lcodex` | Start ChatGPT or local Ollama |
 | `codexgit` | Start Codex with workspace writes and on-request approvals |
-| `codex resume` or `lcodex resume` | Filter saved chats by provider in this directory |
+| `codex resume` or `lcodex resume` | Open the native ChatGPT or Ollama session menu for this directory |
 | `gitstatus` | Check local documentation repos |
 | `gitstatus --fetch` | Refresh tracking data first |
 
-Add `--all` to search every directory or `--last` to open the latest matching chat. See [resume by provider](codex.md#resume-by-provider) for combinations and native controls.
+Add `--all` to search every directory or `--last` to open the latest matching chat. See [native session menus](codex.md#native-session-menus) for combinations and native controls.
 
 The power profiles use ACPI and work independently of [NVIDIA GPU modes](nvidia.md).
 

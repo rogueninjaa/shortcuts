@@ -13,11 +13,11 @@ Open this sheet with `cheat codex`. Run commands in Zsh from the directory you w
 | `lcodex -m qwen35-codex:9b-16k` | Select the larger 9B model |
 | `lcodex -m codex-local/qwen2.5-coder:7b-16k` | Start Qwen Coder |
 | `lcodex -m qwen3.5:9b` | Use the original tag with its own context settings |
-| `source ~/.config/zsh/codex.zsh` | Reload both functions in an existing Zsh tab |
+| `source ~/.config/zsh/codex.zsh` | Load the local launcher and remove the old fzf wrappers in this tab |
 
 The local profile disables apps and plugins to reduce prompt size. The explicit form is `lcodex --disable apps --disable plugins -m qwen35-codex:9b-16k`. The `codexgit` alias runs `codex --sandbox workspace-write --ask-for-approval on-request`.
 
-## Resume by provider
+## Native session menus
 
 | Scope | ChatGPT | Ollama |
 | --- | --- | --- |
@@ -27,21 +27,19 @@ The local profile disables apps and plugins to reduce prompt size. The explicit 
 | Latest across directories | `codex resume --all --last` | `lcodex resume --all --last` |
 | Open a known ID | `codex resume SESSION_ID` | `lcodex resume SESSION_ID` |
 
-The fzf picker lists active top-level sessions for one provider, newest first. Type to search, use ↑/↓ to move, Enter to resume and Esc to cancel. If the list is empty, try `--all`. Both flag orders work with `--last` and `--all`.
+Both commands open the built-in Codex picker. `codex` uses `~/.codex` and `lcodex` uses `~/.codex-ollama`. The two homes share the account sign-in on this machine. Use the matching launcher even for a session ID. The old `command codex --profile ollama-launch resume` shortcut looks in the wrong home.
 
-The Zsh functions intercept `resume` as the first argument with just the flags above. Session IDs, names and other options go directly to Codex. Replace `SESSION_ID` with the UUID printed when exiting. If Codex reports `modelProviderNotConfigured` for an Ollama chat, reopen it with `lcodex resume SESSION_ID`.
+Type to search, use ↑/↓ to select, Enter to resume, Esc to start a new chat or Ctrl+C to quit. Use Tab to focus the directory, status or sort controls and ←/→ to change them. Select Archived to recover an older chat.
 
-## Native controls
+## Manage sessions
 
 | Command | What it does |
 | --- | --- |
-| `command codex resume` | Bypass fzf and open the native picker |
-| `command codex --profile ollama-launch resume` | Open the native picker with the local profile |
 | `lcodex archive SESSION_ID` | Move a local chat to Archived |
 | `lcodex unarchive SESSION_ID` | Restore it to Active |
 | `lcodex delete SESSION_ID` | Permanently delete a saved session after confirmation |
 
-For ChatGPT, use `codex` in place of `lcodex`. In the native picker, Ctrl+A archives the selection, Tab focuses filters, ←/→ changes the filter, Ctrl+T shows the transcript and Ctrl+E expands details. In an active session, use `/model` to change models, `/permissions` to review permissions and F2 to inspect warnings. In Zellij, toggle Ctrl+Alt+G if a key is intercepted.
+For ChatGPT, use `codex` in place of `lcodex`. Ctrl+A archives the selection, Ctrl+T shows the transcript and Ctrl+E expands details. In an active session, use `/model` to change models, `/permissions` to review permissions and F2 to inspect warnings. In Zellij, toggle Ctrl+Alt+G if a key is intercepted.
 
 ## Start and check Ollama
 
