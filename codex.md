@@ -7,13 +7,19 @@ Open this sheet with `cheat codex`. Run commands in Zsh from the directory you w
 | Command | What it does |
 | --- | --- |
 | `codex` | Start the usual ChatGPT session |
-| `lcodex` | Start local Codex with the Ollama profile, currently Qwen 3.5 4B at 16K |
+| `lcodex` | Start local Codex with the Ollama profile, currently Qwen 3.5 9B at 16K |
 | `codexgit` | Start Codex with workspace writes and on-request approvals |
 | `lcodex -m qwen35-codex:4b-16k` | Select the 4B model explicitly |
 | `lcodex -m qwen35-codex:9b-16k` | Select the larger 9B model |
+| `lcodex -m qwen35-codex:4b-32k` | 4B with 32K context |
+| `lcodex -m qwen35-codex:4b-48k` | 4B with 48K context |
+| `lcodex -m qwen35-codex:9b-32k` | 9B with 32K context |
+| `lcodex -m codex-local/qwen3:30b-16k` | Qwen3 30B-A3B, heavy disk reads on this laptop |
 | `lcodex -m codex-local/qwen2.5-coder:7b-16k` | Start Qwen Coder |
 | `lcodex -m qwen3.5:9b` | Use the original tag with its own context settings |
 | `source ~/.config/zsh/codex.zsh` | Load the local launcher and remove the old fzf wrappers in this tab |
+
+Use `-m` for a single session. Edit `~/.codex-ollama/AGENTS.md` once for all local models and start a fresh session. Press Esc to interrupt a running turn before exiting.
 
 The local profile disables apps and plugins to reduce prompt size. The explicit form is `lcodex --disable apps --disable plugins -m qwen35-codex:9b-16k`. The `codexgit` alias runs `codex --sandbox workspace-write --ask-for-approval on-request`.
 
@@ -51,7 +57,7 @@ sudo systemctl start ollama
 ollama list
 ```
 
-Use `ollama ps` or `watch -n 1 ollama ps` during a response to check the processor and context. A 16K tag should show `16384`. Use `gpumode` or `gpustatus` to check [NVIDIA graphics modes](nvidia.md). Run `sudo systemctl stop ollama` before ejecting the SSD.
+Use `ollama ps` or `watch -n 1 ollama ps` during a response to check the processor and context. Expect `16384`, `32768` or `49152` for 16K, 32K or 48K respectively. Use `gpumode` or `gpustatus` to check [NVIDIA graphics modes](nvidia.md). Run `sudo systemctl stop ollama` before ejecting the SSD.
 
 ## Add a model to /model
 
@@ -61,6 +67,17 @@ After downloading a model, for example with `ollama pull qwen3.5:4b`, run the wo
 python3 ~/Documents/workstation-setup/scripts/ollama-context.py
 ```
 
-It creates missing 16K variants for compatible local models and refreshes the picker. Restart `lcodex`, type `/model` and choose a tag ending in `-16k`. Check a saved setting with `ollama show --modelfile qwen35-codex:4b-16k`.
+It creates missing 16K variants for compatible local models and refreshes the picker. It also creates 32K tags for Qwen 3.5 4B and 9B and a 48K tag for 4B. Restart `lcodex` and choose the size in `/model`. Check a saved setting with `ollama show --modelfile qwen35-codex:4b-16k`.
 
 To rebuild the dedicated Ollama profile as well, run `python3 ~/Documents/workstation-setup/scripts/ollama-context.py --restore`. This replaces the local profile and saves the previous version if changed. See `~/Documents/workstation-setup/LOCAL-CODEX.md` for rebuilds after an existing model's weights change.
+
+## Check memory and disk activity
+
+| Command | What it shows |
+| --- | --- |
+| `free -h` | Available RAM, cache and swap |
+| `vmstat 1` | Swap activity in the `si` and `so` columns after the first line |
+| `iostat -y -dm 1` | Read and write rates by drive |
+| `nvidia-smi` | GPU memory and utilization |
+
+**Optional, untested transfer** — `~/.local/bin/move-qwen30b-internal` stops Ollama and copies the shared 30B weights to internal storage. LinuxDrive remains required. Read the prerequisites and rollback in `~/Documents/workstation-setup/LOCAL-CODEX.md` before running it.
