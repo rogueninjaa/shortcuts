@@ -93,7 +93,7 @@ In Kitty, press **Ctrl+Shift+H** to open a snapshot of the scrollback in Neovim.
 | Move one word left / right | `Ctrl+Left` / `Ctrl+Right` |
 | Cut from the cursor to the end | `Ctrl+k` |
 | Cut the whole line in Zsh | `Ctrl+u` |
-| Undo the last edit | `Ctrl+x`, then `Ctrl+u` |
+| Undo the last edit | `Ctrl+_` or `Ctrl+x`, then `Ctrl+u` |
 | Insert the previous command's last argument | `Alt+.` (or `Esc`, then `.`) |
 | Search command history | `Ctrl+r`, then type a distinctive fragment |
 | Complete a filename or command | `Tab` |
