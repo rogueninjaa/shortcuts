@@ -63,7 +63,13 @@ Outside Zellij, use [Kitty’s Neovim pager](terminal.md#read-terminal-output-wi
 | `Ctrl+Alt+g` | Lock or unlock Zellij shortcuts so the foreground program can receive keys like `Ctrl+h` and `Ctrl+s`. |
 | `Ctrl+p`, then `r` or `d` | Open a pane to the right or below. |
 | `Alt+h` / `Alt+j` / `Alt+k` / `Alt+l` | Focus left / down / up / right. At a horizontal edge, left or right can switch tabs. |
-| `Ctrl+t`, then `n` | Open a tab. |
+| `Alt+n` / `Alt+f` | Open a pane / toggle floating panes. |
+| `Ctrl+p`, then `f` | Toggle fullscreen for this pane. |
+| `Ctrl+h` / `Ctrl+n`, then arrows | Move / resize a pane. Press `Esc` to finish. |
+| `Ctrl+t`, then `n` / `r` | Create a tab / rename this tab. Confirm the name with Enter. |
+| `Ctrl+t`, then `1`–`9` | Jump to a numbered Zellij tab inside Kitty. |
+| `Alt+i` / `Alt+o` | Move the tab left / right. |
+| `Ctrl+q` | Quit Zellij. Use detach below to keep processes alive. |
 | `Ctrl+o`, then `w` | Open the session manager. |
 | `Ctrl+o`, then `d` | Detach and keep working processes alive. |
 

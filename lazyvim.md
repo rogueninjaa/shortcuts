@@ -4,6 +4,29 @@ See [Beyond the Vim Tutor](vim.md) for editing exercises, worked answers and a p
 
 Press `Esc` for Normal mode. Tap `Space` and pause to see the which-key menu. For example, tap `Space`, then `b`, and pause again to see buffer commands. Spaces between key names below mean successive presses. A plus sign means hold the keys together. Uppercase letters use Shift.
 
+## MySQL with Dadbod
+
+1. Start the server from a terminal with `sudo systemctl start mysql` if needed.
+2. Press `Space D` to toggle the database sidebar. Select a connection with `j` / `k`, press `Enter`, then open **New query** or a file under **Saved queries**.
+3. Type `SELECT DATABASE(), CURRENT_USER();`, press `Esc`, then `Space S`. If the database is NULL, choose a schema-specific connection or run `USE tp01;` together with your query.
+
+| Where | Keys | Action |
+| --- | --- | --- |
+| Sidebar | `A` / `R` / `?` | Add a connection, refresh or show help |
+| Query | `Space S` | Run the **whole buffer** in Normal mode |
+| Query | `V`, select lines, then `Space S` | Run only the selection |
+| Query | `Space W`, then later `:w` | Name a scratch query, then save edits without executing |
+| Query | `Space E` | Edit bind parameters. This overrides the explorer key here. |
+| Insert mode | `Ctrl+Space` | Request SQL completion |
+| Results | `yic` / `yh` | Copy a cell or the headers |
+| Results | `R` / `Space R` | Rerun or toggle expanded output. **Both execute SQL again.** |
+| Results | `Ctrl+c` / `gq` | Cancel a running query or close the output |
+| Any split | `Ctrl+w p` | Return to the previous window |
+
+Use Shift for uppercase letters. Open queries through DBUI to get the connection and query keys. Table helpers can run immediately. The sidebar uses 26 columns and long SQL lines wrap at word boundaries without changing the file.
+
+Run `cheat mysql` for [connection setup, server commands and more Dadbod keys](mysql.md). Check `:verbose nmap <leader>S` in the query if execution is missing.
+
 ## Open a file or switch buffers
 
 A **buffer** holds a file you've opened. A **window** is a split that displays a buffer. To swap the file in the current split, use a buffer shortcut. To move the cursor to a split you can already see, use a window shortcut.
@@ -37,6 +60,19 @@ In the **Snacks explorer**, use `j` / `k` to select a row, `l` to expand a folde
 
 **Try it with these sheets.** Open `nvim lazyvim.md` from this repository. Press `Space` then the pipe character, use `Space f f` to open `zellij.md` in the new split, and press `Ctrl+h` to return to this file.
 
+## Run coursework with F5
+
+Check `:set filetype?` before running. These file types override the global C++ mapping. F5 saves the current file and opens a terminal in its directory.
+
+| File type | F5 runs |
+| --- | --- |
+| Python | The nearest project's `.venv/bin/python` if executable, otherwise system `python3` |
+| Java | `java` on the source file |
+| JavaScript | `node` on the file |
+| HTML, CSS, PHP | PHP server for the folder at `http://127.0.0.1:8000`. Stop it with `Ctrl+c` in the terminal. |
+
+For SQL use `Space S`. F5 falls back to the C++ command outside the overrides above.
+
 ## Local C++ shortcuts
 
 | Key | What the local mapping does |
@@ -46,6 +82,10 @@ In the **Snacks explorer**, use `j` / `k` to select a row, `l` to expand a folde
 | `F6` | Saves the file, configures CMake in `build/`, builds it, then runs `./build/app` if the build succeeds. |
 
 To look up a shortcut by description, press `Space s k` and type a word such as `window`. To see what defines one exact mapping, enter `:verbose nmap <C-h>`. [LazyVim keymap reference](https://www.lazyvim.org/keymaps)
+
+## Avante
+
+Press `Space a a` to ask, `Space a e` to edit, or `Space a t` to toggle the panel. Use `Space a h` for history, `Space a m` for models and `Space a s` to stop. Check the active provider before sharing code or query results.
 
 ## Neovim registers and the system clipboard
 

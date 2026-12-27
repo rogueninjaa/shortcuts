@@ -6,6 +6,11 @@ These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindin
 
 | Command | What it does |
 | --- | --- |
+| `cheat --list` | List topics. Tab after `cheat ` completes a name. |
+| `ls` / `ll` / `tree` | eza one-level tree, detailed listing with Git status or recursive tree |
+| `take-download` | Move the most recently modified non-hidden item from Downloads here. Check the destination with `pwd` first. |
+| `imhex` | Launch the ImHex Flatpak |
+| `gpumode` / `gpustatus` | Check the graphics profile or detailed status. See `cheat nvidia` for switching. |
 | `sysinfo` | Hardware, temps, uptime, RAM and disk |
 | `aadenied` or `aadenied 30` | AppArmor denials during the last 5 or 30 minutes of this boot |
 | `powerstatus` | Battery, charge limit, power and GPU |
