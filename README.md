@@ -4,6 +4,7 @@ A personal reference for the commands I reach for while editing files and workin
 
 | When I want to… | Open |
 | --- | --- |
+| Launch a tool or search shortcuts with Copilot | [Command palette](copilot.md) |
 | Search windows, paste from history or take a screenshot | [Ubuntu desktop](desktop.md) |
 | Navigate with Caps Lock | `cheat caps` (local link from the workstation setup) |
 | Switch buffers, run coursework or query MySQL with Dadbod | [LazyVim](lazyvim.md) |

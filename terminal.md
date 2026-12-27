@@ -6,6 +6,7 @@ These keys work at an interactive Zsh prompt with Oh My Zsh's Emacs-style bindin
 
 | Command | What it does |
 | --- | --- |
+| `palette` / `palette --list` | Search tools and cheat sheets / list choices. See `cheat copilot` for the hold keys. |
 | `cheat --list` | List topics. Tab after `cheat ` completes a name. |
 | `ls` / `ll` / `tree` | eza one-level tree, detailed listing with Git status or recursive tree |
 | `take-download` | Move the most recently modified non-hidden item from Downloads here. Check the destination with `pwd` first. |
