@@ -7,6 +7,8 @@
 | Letter | Opens |
 | --- | --- |
 | C | Codex |
+| E | Personal Gmail in a Chrome app window |
+| U | University Gmail in a separate Chrome profile |
 | L | Local Codex with Ollama |
 | N | Neovim |
 | M | MySQL work in Neovim with Dadbod. Both French and US M positions work. |
@@ -15,6 +17,8 @@
 | G | Pick a Git repository under your home folder for LazyGit (up to six levels to .git) |
 | S | System information |
 | P | Battery, power profile and GPU mode |
+
+Run `palette e` for personal mail or `palette u` for university mail. Check the account avatar the first time you open each window. To test the desktop shortcuts independently of Copilot, press `Ctrl+Shift+Super+F11` for personal mail or `Ctrl+Shift+Super+F12` for university mail.
 
 The desktop launches in your home directory. Run `palette` in a terminal to use the current directory instead. Use `palette --list` to see the choices or `palette m` to go straight to Dadbod. Opening Dadbod leaves the MySQL service and queries under your control. See `cheat mysql`.
 

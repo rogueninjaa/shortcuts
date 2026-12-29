@@ -5,6 +5,7 @@ Super is the Windows key.
 | I want to… | Keys |
 | --- | --- |
 | Search tools and cheat sheets | Tap Copilot. Hold it with a letter for direct launch. See `cheat copilot`. |
+| Open personal / university Gmail | `Copilot+E` / `Copilot+U` in separate Chrome profiles |
 | Search open windows on all workspaces | `Super+w`, type part of a title or app name, then arrows and `Enter`. Try `kty` for Kitty. |
 | Cycle windows / applications | `Alt+Tab` / `Super+Tab` |
 | Tile the current window left / right | `Super+Left` / `Super+Right` |
