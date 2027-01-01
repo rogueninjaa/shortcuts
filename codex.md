@@ -47,6 +47,19 @@ Type to search, use ↑/↓ to select, Enter to resume, Esc to start a new chat 
 
 For ChatGPT, use `codex` in place of `lcodex`. Ctrl+A archives the selection, Ctrl+T shows the transcript and Ctrl+E expands details. In an active session, use `/model` to change models, `/permissions` to review permissions and F2 to inspect warnings. In Zellij, toggle Ctrl+Alt+G if a key is intercepted.
 
+## Local search in lcodex
+
+Start a fresh session and ask for `search_web` followed by `fetch_page` on a returned link. Keep queries public. Search engines see queries and sites see page requests.
+
+| Action | Command |
+| --- | --- |
+| Check both tools without running a model | `python3 ~/Documents/workstation-setup/lcodex-web/smoke.py` |
+| Start local search | `docker compose --project-directory ~/.config/lcodex-web up -d` |
+| Stop local search | `docker compose --project-directory ~/.config/lcodex-web stop` |
+| Disable both web tools for this session | `lcodex -c 'mcp_servers.localweb.enabled=false'` |
+| Restore tools after a profile rebuild | `python3 ~/Documents/workstation-setup/lcodex-web/configure.py` |
+| Run the local CPU test | `bash ~/Documents/Codex/qwen-test/run.sh 4b high local` |
+
 ## Start and check Ollama
 
 Unlock and mount LinuxDrive first. If the mount check prints nothing, wait for the SSD before starting the service.
