@@ -49,13 +49,16 @@ For ChatGPT, use `codex` in place of `lcodex`. Ctrl+A archives the selection, Ct
 
 ## Local search in lcodex
 
+`lcodex` starts SearXNG automatically, including from Copilot+L. Sessions share it until the last one closes. Docker and other containers keep running independently. SearXNG stays off at boot. For a standalone smoke test, start it manually and stop it afterward.
+
 Start a fresh session and ask for `search_web` followed by `fetch_page` on a returned link. Keep queries public. Search engines see queries and sites see page requests.
 
 | Action | Command |
 | --- | --- |
 | Check both tools without running a model | `python3 ~/Documents/workstation-setup/lcodex-web/smoke.py` |
-| Start local search | `docker compose --project-directory ~/.config/lcodex-web up -d` |
-| Stop local search | `docker compose --project-directory ~/.config/lcodex-web stop` |
+| Check local search | `docker compose --project-directory ~/.config/lcodex-web ps -a searxng` |
+| Start standalone search | `docker compose --project-directory ~/.config/lcodex-web start searxng` |
+| Stop standalone search | `docker compose --project-directory ~/.config/lcodex-web stop searxng` |
 | Disable both web tools for this session | `lcodex -c 'mcp_servers.localweb.enabled=false'` |
 | Restore tools after a profile rebuild | `python3 ~/Documents/workstation-setup/lcodex-web/configure.py` |
 | Run the local CPU test | `bash ~/Documents/Codex/qwen-test/run.sh 4b high local` |
