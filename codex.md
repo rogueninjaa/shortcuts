@@ -7,7 +7,7 @@ Open this sheet with `cheat codex`. Run commands in Zsh from the directory you w
 | Command | What it does |
 | --- | --- |
 | `codex` | Start the usual ChatGPT session |
-| `lcodex` | Start local Codex with the Ollama profile, currently Qwen 3.5 9B at 16K |
+| `lcodex` | Start local Codex with the Ollama profile, currently a Qwen3.5 9B GGUF at 16K with high reasoning |
 | `codexgit` | Start Codex with workspace writes and on-request approvals |
 | `lcodex -m qwen35-codex:4b-16k` | Select the 4B model explicitly |
 | `lcodex -m qwen35-codex:9b-16k` | Select the larger 9B model |
@@ -19,7 +19,7 @@ Open this sheet with `cheat codex`. Run commands in Zsh from the directory you w
 | `lcodex -m qwen3.5:9b` | Use the original tag with its own context settings |
 | `source ~/.config/zsh/codex.zsh` | Load the local launcher and remove the old fzf wrappers in this tab |
 
-Use `-m` for a single session. Edit `~/.codex-ollama/AGENTS.md` once for all local models and start a fresh session. Press Esc to interrupt a running turn before exiting.
+Use `-m` for a single session. If the model helper reports a Qwen3.5 GGUF format mismatch, see `LOCAL-CODEX.md` in the workstation repo before rebuilding the generated tag. Edit `~/.codex-ollama/AGENTS.md` once for all local models and start a fresh session. Press Esc to interrupt a running turn before exiting.
 
 The local profile disables apps and plugins to reduce prompt size. The explicit form is `lcodex --disable apps --disable plugins -m qwen35-codex:9b-16k`. The `codexgit` alias runs `codex --sandbox workspace-write --ask-for-approval on-request`.
 
